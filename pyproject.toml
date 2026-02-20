@@ -1,0 +1,29 @@
+[project]
+name = "calendaragents"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [{ name = "CalendarAgents Maintainers" }]
+requires-python = ">=3.11"
+dependencies = [
+    "aiosmtplib>=5.1.0",
+    "cryptography>=46.0.4",
+    "flask>=3.1.2",
+    "icalendar>=6.3.2",
+    "imapclient>=3.1.0",
+    "ollama>=0.6.1",
+    "pydantic[email]>=2.12.5",
+    "pynacl>=1.6.2",
+    "python-dateutil>=2.9.0.post0",
+    "pyyaml>=6.0.3",
+    "sqlmodel>=0.0.31",
+    "structlog>=25.5.0",
+    "typer>=0.21.1",
+]
+
+[project.scripts]
+calendaragents = "calendaragents.main:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

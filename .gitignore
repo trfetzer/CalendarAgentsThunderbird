@@ -1,0 +1,21 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.uv-cache
+
+# OS files
+.DS_Store
+
+# Runtime state/secrets
+state/*.db
+state/*.db-wal
+state/*.db-shm
+state/*.key
+state/*.pub

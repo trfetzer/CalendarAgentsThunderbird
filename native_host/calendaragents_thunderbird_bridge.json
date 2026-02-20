@@ -1,0 +1,7 @@
+{
+  "name": "calendaragents_thunderbird_bridge",
+  "description": "CalendarAgents Thunderbird native messaging bridge",
+  "path": "/ABSOLUTE/PATH/TO/CalendarAgentsThunderbird/native_host/calendaragents_tb_host.py",
+  "type": "stdio",
+  "allowed_extensions": ["calendaragents-draft-bridge@local"]
+}

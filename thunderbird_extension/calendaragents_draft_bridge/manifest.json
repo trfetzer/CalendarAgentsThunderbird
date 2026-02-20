@@ -1,0 +1,15 @@
+{
+  "manifest_version": 2,
+  "name": "CalendarAgents Draft Bridge",
+  "version": "0.1.0",
+  "applications": {
+    "gecko": {
+      "id": "calendaragents-draft-bridge@local",
+      "strict_min_version": "102.0"
+    }
+  },
+  "permissions": ["compose", "compose.save", "accountsRead", "nativeMessaging", "tabs"],
+  "background": {
+    "scripts": ["background.js"]
+  }
+}

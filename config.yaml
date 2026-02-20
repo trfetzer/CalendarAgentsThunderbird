@@ -1,0 +1,42 @@
+email: you@example.com
+transport: thunderbird
+outbound_mode: draft
+allow_duplicate_drafts: false
+draft_attach_protocol_json: false
+zoom_link: ""
+working_hours_tz: UTC
+working_hours_start: 9
+working_hours_end: 18
+granularity_minutes: 30
+thunderbird:
+  profile_path: /Users/you/Library/Thunderbird/Profiles/xxxx.default-release
+  poll_seconds: 300
+  max_messages: 100
+  recent_hours: 2
+  ignore_existing: false
+  use_native_messaging: true
+  native_socket_path: /tmp/calendaragents_thunderbird.sock
+  streams:
+    - name: primary
+      inbox_path: ImapMail/imap.gmail.com/INBOX
+      drafts_path: ImapMail/imap.gmail.com/Drafts
+      format: mbox
+      identity_email: you@example.com
+      header_overrides:
+        X-Identity-Key: id1
+        X-Account-Key: account1
+policy:
+  auto_negotiate: true
+  auto_commit: false
+  external_commit_requires_ui: true
+  unknown_sender_autonomy: false
+  veto_timeout_seconds: 600
+  max_duration_minutes: 120
+state_path: state/agent.db
+key_path: state/agent.key
+pubkey_path: state/agent.pub
+debug_ui: false
+ollama:
+  endpoint: http://localhost:11434
+  model: gpt-oss:20b
+  temperature: 0.1
